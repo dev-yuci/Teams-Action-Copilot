@@ -1,0 +1,86 @@
+# ---- Global secrets & env ----
+.env
+.env.*
+!.env.example
+
+# ---- OS / IDE ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.iml
+*.code-workspace
+
+# ---- Logs & temp ----
+logs/
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+
+# ---- Python / FastAPI ----
+venv/
+.venv/
+ENV/
+env/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.cache/
+dist/
+build/
+htmlcov/
+coverage/
+*.egg-info/
+.eggs/
+
+# ML artifacts (large/derived)
+backend/ml/*.pkl
+backend/ml/*.joblib
+backend/ml/models/
+
+# Data files that may include PII
+backend/examples/label.csv
+backend/examples/*.csv
+!backend/examples/label_template.csv
+
+# Word/Office temp files
+~$*
+
+# Optional: local meeting doc kept out of VCS
+/Teams-Exam-Long-Detail.docx
+
+# ---- Node / Next.js ----
+node_modules/
+frontend/node_modules/
+frontend/.next/
+.next/
+out/
+.turbo/
+.npm/
+.pnpm-store/
+.yarn/
+.yarn/cache/
+.yarn/install-state.gz
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarnrc.yml
+.vercel/
+
+# Next.js envs
+frontend/.env.local
+frontend/.env*
+
+# Build artifacts (JS/TS)
+frontend/dist/
+frontend/build/
+
+
